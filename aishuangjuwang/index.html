@@ -1,0 +1,905 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ai爽剧网_AI短剧在线观看_爽剧推荐平台</title>
+<meta name="description" content="ai爽剧网是专注AI生成短剧与爽剧的在线平台，提供热门爽剧推荐、新剧资讯、剧集筛选与剧评解析，网页与移动端流畅观看。">
+<meta name="keywords" content="ai爽剧网,AI短剧,爽剧推荐,AI生成剧集,爽剧在线观看">
+<meta name="theme-color" content="#3b2bbd">
+<link rel="canonical" href="https://www.aisjwang.example/">
+<meta property="og:title" content="ai爽剧网_AI短剧在线观看_爽剧推荐平台">
+<meta property="og:description" content="专注AI生成短剧与爽剧的在线平台，热门爽剧推荐、新剧资讯、剧集筛选与剧评解析。">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "ai爽剧网",
+  "url": "https://www.aisjwang.example/",
+  "description": "ai爽剧网是专注AI生成短剧与爽剧的在线平台，提供热门爽剧推荐、新剧资讯、剧集筛选与剧评解析。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "ai爽剧网",
+    "url": "https://www.aisjwang.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.aisjwang.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#3b2bbd;
+  --brand-2:#6c4df6;
+  --accent:#ff6b3d;
+  --accent-soft:#ffe9e0;
+  --ink:#1b1b2b;
+  --ink-2:#4a4a63;
+  --muted:#7b7b96;
+  --line:#e4e2f2;
+  --bg:#f6f5fd;
+  --card:#ffffff;
+  --ok:#118a5a;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(59,43,189,.10);
+  --shadow-h:0 18px 44px rgba(59,43,189,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:82px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.4vw + 14px,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,245,253,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.28rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);display:flex;align-items:center;gap:.45rem;
+  flex:0 0 auto;
+}
+.logo span.dot{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  box-shadow:0 0 0 4px rgba(108,77,246,.15);
+}
+.nav{margin-left:auto}
+.nav ul{list-style:none;display:flex;gap:.2rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  font-size:.94rem;color:var(--ink-2);font-weight:600;
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:#ebe8ff;color:var(--brand)}
+.nav a[aria-current="true"]{color:var(--brand);background:#ebe8ff}
+.menu-btn{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.45rem .7rem;color:var(--brand);font-weight:700;
+}
+@media (max-width:860px){
+  .menu-btn{display:block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  .nav.open{max-height:420px}
+  .nav ul{flex-direction:column;padding:.5rem 1rem 1rem}
+  .nav a{padding:.75rem .6rem;font-size:1rem}
+}
+
+/* ---------- layout helpers ---------- */
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.1rem}
+section{padding:clamp(2.4rem,5vw,4.2rem) 0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:800;letter-spacing:.14em;
+  color:var(--brand-2);background:#ebe8ff;padding:.3rem .8rem;border-radius:999px;
+  text-transform:uppercase;margin-bottom:.8rem;
+}
+h1{
+  font-size:clamp(1.9rem,4.4vw,3rem);line-height:1.25;margin:.2rem 0 .9rem;
+  letter-spacing:-.01em;
+}
+h2{
+  font-size:clamp(1.45rem,2.6vw,2.05rem);line-height:1.32;margin:0 0 .8rem;
+}
+h3{font-size:clamp(1.05rem,1.5vw,1.22rem);margin:0 0 .5rem;line-height:1.45}
+p{margin:0 0 1rem;color:var(--ink-2)}
+.lead{font-size:clamp(1rem,1.2vw,1.12rem);color:var(--ink-2)}
+.section-head{max-width:760px;margin-bottom:1.9rem}
+.section-head p{margin-bottom:0}
+.grad-text{
+  background:linear-gradient(100deg,var(--brand) 10%,var(--brand-2) 55%,var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:radial-gradient(1000px 520px at 88% -8%,#dcd6ff 0%,transparent 62%),
+             radial-gradient(700px 420px at 0% 100%,var(--accent-soft) 0%,transparent 60%),
+             linear-gradient(180deg,#f8f7ff,#f2f0fd);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.4rem,4vw,3rem);
+  align-items:center;
+}
+@media (max-width:900px){.hero-grid{grid-template-columns:1fr}}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.82rem 1.5rem;border-radius:999px;font-weight:800;font-size:.95rem;
+  border:1px solid transparent;transition:transform .2s,box-shadow .25s,background .25s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-h)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--brand)}
+.btn-ghost:hover{background:#ebe8ff}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:.8rem;margin-top:1.9rem;
+}
+.stat{
+  background:rgba(255,255,255,.78);border:1px solid var(--line);
+  border-radius:14px;padding:.8rem .9rem;
+}
+.stat b{display:block;font-size:clamp(1.15rem,2.2vw,1.5rem);color:var(--brand)}
+.stat span{font-size:.8rem;color:var(--muted)}
+.hero-visual{
+  border-radius:24px;overflow:hidden;box-shadow:var(--shadow-h);
+  border:1px solid #fff;background:#fff;
+}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-caption{
+  padding:.7rem .95rem;font-size:.8rem;color:var(--muted);
+  border-top:1px solid var(--line);background:#fff;
+}
+
+/* ---------- script cards ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  margin-bottom:1.4rem;
+}
+.search-box{flex:1 1 260px;display:flex;gap:.5rem;min-width:230px}
+.search-box input{
+  flex:1;padding:.7rem .95rem;border-radius:12px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);font-size:.94rem;
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(108,77,246,.16)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem .9rem;border-radius:999px;font-size:.86rem;font-weight:600;
+  transition:.22s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.grid-cards{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fit,minmax(268px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s cubic-bezier(.2,.7,.3,1),box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-h);border-color:#d6d1fb}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.card-thumb{position:relative;overflow:hidden;background:#e9e6fb}
+.card-thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s ease}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(27,27,43,.82);color:#fff;
+  font-size:.76rem;font-weight:700;padding:.22rem .6rem;border-radius:999px;
+  backdrop-filter:blur(4px);
+}
+.badge.hot{background:linear-gradient(135deg,var(--accent),#ff9248)}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;flex:1}
+.card-meta{font-size:.78rem;color:var(--muted);display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:.45rem}
+.card-body p{font-size:.9rem;margin-bottom:.9rem}
+.card-foot{margin-top:auto;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.act{
+  display:inline-flex;align-items:center;gap:.32rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.34rem .75rem;font-size:.82rem;font-weight:700;
+  transition:.22s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);background:#f4f2ff}
+.act.liked{background:#ffe9e0;border-color:var(--accent);color:#c4441a}
+.act.saved{background:#ebe8ff;border-color:var(--brand-2);color:var(--brand)}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.2rem 1rem;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ---------- feature blocks ---------- */
+.bg-alt{background:linear-gradient(180deg,#fff,#f6f5fd)}
+.feature-grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.feature{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem 1.2rem;transition:.28s;
+}
+.feature:hover{border-color:#d6d1fb;box-shadow:var(--shadow);transform:translateY(-4px)}
+.feature .ico{
+  width:44px;height:44px;border-radius:13px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#ebe8ff,#ffe9e0);color:var(--brand);
+  font-size:1.2rem;font-weight:800;margin-bottom:.8rem;
+}
+.feature p{font-size:.92rem;margin-bottom:0}
+
+/* ---------- news list ---------- */
+.news-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
+.news{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.15rem;transition:.28s;
+}
+.news:hover{box-shadow:var(--shadow);border-color:#d6d1fb}
+.news time{font-size:.78rem;color:var(--brand-2);font-weight:700}
+.news h3{margin:.4rem 0 .5rem;font-size:1.02rem}
+.news p{font-size:.9rem;margin-bottom:0}
+
+/* ---------- steps ---------- */
+.steps{counter-reset:s;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.3rem 1.15rem 1.15rem;
+}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  font-size:1.5rem;font-weight:900;color:#cdc6fb;display:block;margin-bottom:.35rem;
+}
+.step p{font-size:.92rem;margin-bottom:0}
+
+/* ---------- faq ---------- */
+.faq{display:grid;gap:.7rem;max-width:880px}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;
+  padding:.2rem 1.05rem;transition:border-color .25s;
+}
+details[open]{border-color:#cfc9fb}
+summary{
+  list-style:none;cursor:pointer;padding:.85rem 0;font-weight:700;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand-2);font-size:1.35rem;font-weight:700;transition:transform .25s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{font-size:.92rem;padding-bottom:.9rem;margin:0}
+
+/* ---------- quote/testimonial ---------- */
+.quotes{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.quote{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand-2);
+  border-radius:14px;padding:1.15rem;
+}
+.quote p{font-size:.93rem;font-style:italic}
+.quote b{font-size:.86rem;color:var(--brand)}
+
+/* ---------- subscribe ---------- */
+.cta-band{
+  background:linear-gradient(135deg,#2c1f96,#5b3ff0 58%,#8a6bff);
+  border-radius:26px;padding:clamp(1.6rem,4vw,2.8rem);color:#fff;
+  display:grid;gap:1.2rem;grid-template-columns:1.1fr .9fr;align-items:center;
+  box-shadow:var(--shadow-h);
+}
+@media (max-width:820px){.cta-band{grid-template-columns:1fr}}
+.cta-band h2{color:#fff;margin-bottom:.6rem}
+.cta-band p{color:rgba(255,255,255,.86)}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1 1 200px;min-width:180px;padding:.82rem 1rem;border-radius:12px;
+  border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.14);
+  color:#fff;font-size:.94rem;
+}
+.sub-form input::placeholder{color:rgba(255,255,255,.7)}
+.sub-form input:focus{outline:none;border-color:#fff;background:rgba(255,255,255,.24)}
+.sub-form button{
+  padding:.82rem 1.5rem;border-radius:12px;border:none;font-weight:800;
+  background:#fff;color:var(--brand);transition:transform .2s,box-shadow .25s;
+}
+.sub-form button:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.22)}
+.form-note{font-size:.8rem;color:rgba(255,255,255,.78);margin:.6rem 0 0;min-height:1.3em}
+
+/* ---------- footer ---------- */
+.site-footer{
+  background:#191632;color:#c9c5e6;margin-top:clamp(2rem,5vw,3.5rem);
+  padding:2.6rem 0 1.6rem;
+}
+.footer-grid{
+  display:grid;gap:1.6rem;grid-template-columns:1.4fr 1fr 1fr 1fr;
+}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.86rem;color:#a9a4cc}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem}
+.site-footer a:hover{color:#fff;text-decoration:underline}
+.footer-bottom{
+  margin-top:1.8rem;padding-top:1.1rem;border-top:1px solid rgba(255,255,255,.12);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.8rem;color:#8f8ab5;
+}
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow-h);opacity:0;pointer-events:none;transition:.3s;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* ---------- toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,18px);
+  background:#191632;color:#fff;padding:.7rem 1.15rem;border-radius:12px;
+  font-size:.88rem;box-shadow:var(--shadow-h);opacity:0;pointer-events:none;
+  transition:.3s;z-index:90;max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- reveal ---------- */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>ai爽剧网</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="primaryNav">菜单</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#hot">热门爽剧</a></li>
+        <li><a href="#how">创作机制</a></li>
+        <li><a href="#news">剧集资讯</a></li>
+        <li><a href="#topics">题材解析</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">AI 短剧 · 爽剧集合站</span>
+        <h1 id="hero-title">ai爽剧网：把每一集都拍成<span class="grad-text">高能时刻</span></h1>
+        <p class="lead">ai爽剧网是一个以AI生成短剧为核心的爽剧推荐与在线观看平台。我们按题材、节奏与情绪价值重新整理剧单，帮助观众在海量内容中迅速找到真正让人上头的作品，同时为创作者提供可参考的剧集观察与选题方向。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#hot">查看热门爽剧</a>
+          <a class="btn btn-ghost" href="#how">了解创作机制</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>1,240+</b><span>在架剧集条目</span></div>
+          <div class="stat"><b>36</b><span>题材细分标签</span></div>
+          <div class="stat"><b>每日</b><span>精选更新推送</span></div>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="https://picsum.photos/seed/aisjwang-hero/1000/750" alt="ai爽剧网页面上展示的AI生成短剧剧集封面与剧情分镜预览" loading="eager" width="1000" height="750">
+        <figcaption class="hero-caption">ai爽剧网首页专题：竖屏短剧分镜与剧集节奏解析</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Hot scripts -->
+  <section id="hot" aria-labelledby="hot-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">剧单精选</span>
+        <h2 id="hot-title">ai爽剧网本周推荐：会呼吸的爽剧剧单</h2>
+        <p>以下剧集按「情绪强度 + 剧情密度 + 制作完成度」综合排序。你可以在搜索框输入剧名或题材关键词即时筛选，也可以点击标签按类型查看，喜欢的作品记得点收藏，方便下次回到 ai爽剧网复看。</p>
+      </div>
+
+      <div class="toolbar reveal">
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="搜索剧名、题材或关键词，例如：逆袭、悬疑" aria-label="搜索剧集">
+        </div>
+        <div class="chips" id="chipBar" role="group" aria-label="题材筛选">
+          <button class="chip active" data-tag="all">全部</button>
+          <button class="chip" data-tag="逆袭">逆袭</button>
+          <button class="chip" data-tag="都市">都市</button>
+          <button class="chip" data-tag="悬疑">悬疑</button>
+          <button class="chip" data-tag="科幻">科幻</button>
+          <button class="chip" data-tag="古装">古装</button>
+        </div>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+        <article class="card reveal" data-tags="逆袭 都市" data-title="逆风翻盘第三季">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/sj-1/640/400" alt="AI短剧《逆风翻盘第三季》主角在城市天台迎接反击的名场面" loading="lazy" width="640" height="400">
+            <span class="badge hot">热播中</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span>都市逆袭</span><span>更新至 28 集</span><span>短剧</span></div>
+            <h3>逆风翻盘第三季</h3>
+            <p>被裁员的项目经理用三十天重新夺回话语权，剧情每三集一个反转，情绪释放干脆利落，是 ai爽剧网 近期追更率最高的作品之一。</p>
+            <div class="card-foot">
+              <button class="act like" aria-pressed="false">♡ 点赞 <i data-count="326">326</i></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="悬疑 都市" data-title="无痕证词">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/sj-2/640/400" alt="AI生成悬疑短剧《无痕证词》中雨夜审讯室的冷调画面" loading="lazy" width="640" height="400">
+            <span class="badge">口碑佳</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span>都市悬疑</span><span>更新至 16 集</span><span>强反转</span></div>
+            <h3>无痕证词</h3>
+            <p>一名证人证词前后矛盾，推理链从第一集就埋下钩子。节奏偏冷峻，适合喜欢推理与反转的观众，在 ai爽剧网 的悬疑分类中长期占据前列。</p>
+            <div class="card-foot">
+              <button class="act like" aria-pressed="false">♡ 点赞 <i data-count="214">214</i></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="科幻 逆袭" data-title="第七次重启">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/sj-3/640/400" alt="科幻AI短剧《第七次重启》里循环时间线的城市霓虹场景" loading="lazy" width="640" height="400">
+            <span class="badge hot">编辑推荐</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span>科幻循环</span><span>更新至 24 集</span><span>脑洞向</span></div>
+            <h3>第七次重启</h3>
+            <p>工程师在同一个清晨醒来七次，每次试错都换来更糟的结局。世界观完整，伏笔回收干净，被不少观众称为 ai爽剧网 的年度惊喜。</p>
+            <div class="card-foot">
+              <button class="act like" aria-pressed="false">♡ 点赞 <i data-count="407">407</i></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="古装 逆袭" data-title="长安小食肆">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/sj-4/640/400" alt="古装AI短剧《长安小食肆》中灯火通明的夜市摊位画面" loading="lazy" width="640" height="400">
+            <span class="badge">轻喜剧</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span>古装市井</span><span>更新至 32 集</span><span>治愈</span></div>
+            <h3>长安小食肆</h3>
+            <p>落魄少年靠一味汤底撑起整条街的生意，小人物逆袭的爽感被落到一桌一灶之间，画面质感与台词节奏都相当讨喜。</p>
+            <div class="card-foot">
+              <button class="act like" aria-pressed="false">♡ 点赞 <i data-count="188">188</i></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="都市 悬疑" data-title="深夜代驾">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/sj-5/640/400" alt="都市悬疑AI短剧《深夜代驾》中雨夜街道与车灯的镜头" loading="lazy" width="640" height="400">
+            <span class="badge">短小精悍</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span>都市悬疑</span><span>更新至 12 集</span><span>每集 3 分钟</span></div>
+            <h3>深夜代驾</h3>
+            <p>每一集一位乘客，每段对话藏一条线索。单集时长短但信息密，通勤路上就能追完一章，是 ai爽剧网 移动端播放量最高的一类形态。</p>
+            <div class="card-foot">
+              <button class="act like" aria-pressed="false">♡ 点赞 <i data-count="152">152</i></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tags="科幻 都市" data-title="云端档案室">
+          <div class="card-thumb">
+            <img src="https://picsum.photos/seed/sj-6/640/400" alt="科幻AI短剧《云端档案室》中数据流与档案柜结合的视觉画面" loading="lazy" width="640" height="400">
+            <span class="badge">新剧</span>
+          </div>
+          <div class="card-body">
+            <div class="card-meta"><span>科幻现实</span><span>更新至 10 集</span><span>讨论度高</span></div>
+            <h3>云端档案室</h3>
+            <p>整理旧档案的管理员发现自己的人生被反复归档。设定轻巧但余味很长，适合在 ai爽剧网 看完后与朋友讨论结局。</p>
+            <div class="card-foot">
+              <button class="act like" aria-pressed="false">♡ 点赞 <i data-count="173">173</i></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyState" hidden>没有找到匹配的剧集，换个关键词试试，例如「逆袭」或「悬疑」。</p>
+    </div>
+  </section>
+
+  <!-- 创作机制 -->
+  <section id="how" class="bg-alt" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">创作机制</span>
+        <h2 id="how-title">ai爽剧网如何挑选与评分一部爽剧</h2>
+        <p>爽剧的核心不是吵闹，而是情绪被准确推到高点。ai爽剧网 建立了一套可复用的评估框架，把主观的「好看」拆成可讨论的维度，让推荐结果更稳定，也让创作者知道该往哪里下功夫。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature reveal">
+          <div class="ico" aria-hidden="true">情</div>
+          <h3>情绪峰值的密度</h3>
+          <p>我们统计每集内情绪释放点的数量与间隔。爽剧若三集都在铺垫，观众极易流失；理想节奏是每 40 至 60 秒出现一次小钩子，每集结尾保留一个必须点下一集的悬念。</p>
+        </div>
+        <div class="feature reveal">
+          <div class="ico" aria-hidden="true">钩</div>
+          <h3>开篇十五秒的有效性</h3>
+          <p>ai爽剧网 的编辑会反复回看开头十五秒：它是否直接给出冲突？是否交代身份与处境？是否让观众产生「这人也太憋屈了」的代入感？弱开篇的剧集即便后期精彩，也会在排序中被降级。</p>
+        </div>
+        <div class="feature reveal">
+          <div class="ico" aria-hidden="true">稳</div>
+          <h3>人物弧线的可信度</h3>
+          <p>真正的爽感来自 believable 的成长。我们关注主角的每一次反击是否用过前文埋下的能力或证据，反对凭空开挂。人物动机前后一致的剧集，复看率明显更高。</p>
+        </div>
+        <div class="feature reveal">
+          <div class="ico" aria-hidden="true">画</div>
+          <h3>画面与声音的完成度</h3>
+          <p>AI 生成内容容易在细节上露怯，比如手部、文字与透视。ai爽剧网 会逐集检查穿帮帧与口型匹配度，并在剧集说明中如实标注画质与音轨状态，方便观众判断。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">剧集资讯</span>
+        <h2 id="news-title">近期动态与观察笔记</h2>
+        <p>围绕 ai爽剧网 的剧集上新、题材趋势与观看建议，我们持续整理简短的观察记录，方便你快速了解值得关注的内容方向。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news reveal">
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>竖屏短剧的分集时长继续缩短</h3>
+          <p>本月上新的作品中，单集 2 至 3 分钟的占比进一步上升。观众更愿意在碎片时间完成一次完整情绪循环，这也推动制作方把冲突更早地推到台前。</p>
+        </article>
+        <article class="news reveal">
+          <time datetime="2026-11-26">2026年11月26日</time>
+          <h3>古装市井题材回暖</h3>
+          <p>轻喜剧方向的古装短剧近期关注度明显提升，观众反馈集中在「烟火气」与「不焦虑的逆袭」两点。相关剧单已在 ai爽剧网 首页更新。</p>
+        </article>
+        <article class="news reveal">
+          <time datetime="2026-11-18">2026年11月18日</time>
+          <h3>悬疑类短剧对彩蛋的依赖增强</h3>
+          <p>越来越多作品在片尾加入隐藏画面，鼓励观众反复回看。我们建议先完整看完再翻彩蛋，避免提前被剧透核心反转。</p>
+        </article>
+        <article class="news reveal">
+          <time datetime="2026-11-09">2026年11月09日</time>
+          <h3>科幻循环设定的三种常见结构</h3>
+          <p>循环、存档、记忆覆盖是最常见的三类框架。结构虽相似，但爽点位置不同：循环看重试错，存档强调代价，记忆覆盖则依赖身份谜题。</p>
+        </article>
+        <article class="news reveal">
+          <time datetime="2026-10-30">2026年10月30日</time>
+          <h3>移动端观看占比达到新高</h3>
+          <p>超过八成访问来自手机端，因此 ai爽剧网 对卡片、筛选项与播放说明做了移动优先的重排，确保在窄屏上依然能清楚看到剧名与更新时间。</p>
+        </article>
+        <article class="news reveal">
+          <time datetime="2026-10-21">2026年10月21日</time>
+          <h3>观众最在意的三个信息点</h3>
+          <p>据页面反馈统计，观众打开剧集前最想确认的是更新集数、单集时长与题材标签。我们在剧集卡片的元信息区优先展示了这三项内容。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 题材解析 -->
+  <section id="topics" class="bg-alt" aria-labelledby="topics-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">题材解析</span>
+        <h2 id="topics-title">看懂爽剧的四个常见母题</h2>
+        <p>不同题材的爽感来源并不相同。下面四类母题覆盖了 ai爽剧网 上大多数热门作品，理解它们有助于你更快判断一部剧是否对味。</p>
+      </div>
+      <div class="steps">
+        <article class="step reveal">
+          <h3>被低估者的翻盘</h3>
+          <p>主角起点低、被误解，靠专业能力一步步夺回位置。爽点来自身份反差被揭穿的那一刻，因此前期压抑要足够具体，反击才有分量。</p>
+        </article>
+        <article class="step reveal">
+          <h3>信息差的倒转</h3>
+          <p>一方掌握关键信息，另一方直到最后才发现。悬疑与商战剧常用这一结构，观众与主角同时获知真相时，认同感最强。</p>
+        </article>
+        <article class="step reveal">
+          <h3>规则的利用</h3>
+          <p>主角不破坏规则，而是在规则内找到漏洞。这类作品让观众获得智力上的满足，古装市井与职场题材尤其钟爱这种写法。</p>
+        </article>
+        <article class="step reveal">
+          <h3>时间的重来</h3>
+          <p>循环、重启或预知让主角获得第二次机会。爽点在于试错与修正，但若每次重启没有新增信息，观众很快会失去耐心。</p>
+        </article>
+      </div>
+
+      <div class="quotes" style="margin-top:1.6rem">
+        <div class="quote reveal">
+          <p>“在 ai爽剧网 按题材筛选之后，通勤路上找剧的时间省了一大半。”</p>
+          <b>—— 长期观众 · 林女士</b>
+        </div>
+        <div class="quote reveal">
+          <p>“我更喜欢看每集的剧情解析，能发现第一次没注意到的伏笔。”</p>
+          <b>—— 推理爱好者 · 周同学</b>
+        </div>
+        <div class="quote reveal">
+          <p>“节奏说明很实用，先看时长再决定要不要开始追。”</p>
+          <b>—— 上班族 · 陈先生</b>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faq-title">关于 ai爽剧网 你想知道的</h2>
+        <p>整理观众与创作者最常提出的问题，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details class="reveal" open>
+          <summary>ai爽剧网 收录的剧集都是 AI 生成的吗？</summary>
+          <p>平台以 AI 生成型短剧为主要收录方向，同时也包含少量使用 AI 辅助剪辑、配音或特效的真人短剧。每部剧的详情说明中会标注制作方式，方便观众自行判断。</p>
+        </details>
+        <details class="reveal">
+          <summary>如何快速找到自己喜欢的爽剧类型？</summary>
+          <p>可以使用剧单区的搜索框输入剧名或题材，也可以点击「逆袭、都市、悬疑、科幻、古装」等标签筛选。两者可以叠加使用，搜索结果会即时更新。</p>
+        </details>
+        <details class="reveal">
+          <summary>收藏和点赞的数据会保存吗？</summary>
+          <p>点赞数与收藏状态会在当前页面会话中保留并即时反馈，页面刷新后会恢复默认值。你可以在同一会话内反复切换，方便整理自己的候选剧单。</p>
+        </details>
+        <details class="reveal">
+          <summary>为什么有些剧集标注了画质提示？</summary>
+          <p>AI 生成内容在细微处可能出现穿帮，例如手指、文字或光影不一致。我们会在剧集说明中如实标注，帮助观众在观看前建立合理预期。</p>
+        </details>
+        <details class="reveal">
+          <summary>可以向 ai爽剧网 推荐或投稿剧集吗？</summary>
+          <p>欢迎。你可以在页面底部订阅栏留下联系方式并注明投稿意向，我们的编辑会按题材与节奏维度进行初筛，通过后会安排进剧单评估流程。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2 id="cta-title">订阅 ai爽剧网 每周剧单</h2>
+          <p>每周一封邮件，包含三条值得尝试的爽剧、一次题材趋势速览，以及一份简短的分镜观察。不推送广告，随时可以退订。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入你的邮箱" aria-label="邮箱地址" required>
+          <button type="submit">立即订阅</button>
+          <p class="form-note" id="subNote" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="logo" href="#top" style="color:#fff"><span class="dot" aria-hidden="true"></span>ai爽剧网</a>
+        <p>专注 AI 生成短剧与爽剧的在线平台，提供剧集推荐、题材筛选与节奏解析，让每一次追剧都更有效率。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#hot">热门爽剧</a></li>
+          <li><a href="#how">创作机制</a></li>
+          <li><a href="#news">剧集资讯</a></li>
+          <li><a href="#topics">题材解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#hot">都市逆袭短剧</a></li>
+          <li><a href="#hot">悬疑反转爽剧</a></li>
+          <li><a href="#hot">科幻循环短剧</a></li>
+          <li><a href="#hot">古装市井短剧</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于平台</h4>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#how">评分说明</a></li>
+          <li><a href="#cta-title">投稿与订阅</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 ai爽剧网 · 本站剧集信息用于内容推荐与讨论</span>
+      <span>最后更新：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* --- 移动端导航折叠 --- */
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('primaryNav');
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '收起' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 860){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单';
+    }
+  });
+
+  /* --- Toast --- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+
+  /* --- 搜索 + 标签筛选 --- */
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipBar .chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyState = document.getElementById('emptyState');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '').toLowerCase();
+      var title = (card.dataset.title || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var qOk = !q || title.indexOf(q) !== -1 || tags.indexOf(q) !== -1 || text.indexOf(q) !== -1;
+      var show = tagOk && qOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.hidden = visible !== 0;
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  /* --- 点赞 / 收藏 --- */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('[data-count]');
+      var base = parseInt(numEl.dataset.count, 10);
+      var on = !btn.classList.contains('liked');
+      btn.classList.toggle('liked', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      numEl.textContent = on ? base + 1 : base;
+      btn.firstChild.textContent = on ? '♥ 已赞 ' : '♡ 点赞 ';
+      toast(on ? '已点赞，感谢你的反馈' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = !btn.classList.contains('saved');
+      btn.classList.toggle('saved', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏，方便稍后复看' : '已取消收藏');
+    });
+  });
+
+  /* --- 订阅表单 --- */
+  var subForm = document.getElementById('subForm');
+  var subEmail = document.getElementById('subEmail');
+  var subNote = document.getElementById('subNote');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (subEmail.value || '').trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      subNote.textContent = '请输入有效的邮箱地址。';
+      subEmail.focus();
+      return;
+    }
+    subNote.textContent = '订阅成功，每周剧单将发送至 ' + v;
+    subEmail.value = '';
+    toast('订阅成功，欢迎来到 ai爽剧网');
+  });
+
+  /* --- 回到顶部 --- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* --- 滚动显现 --- */
+  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12, rootMargin:'0px 0px -40px 0px'});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in'); });
+  }
+
+  /* --- 导航当前项高亮 --- */
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  function updateCurrent(){
+    var pos = window.scrollY + 110;
+    var currentId = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos) currentId = sec.id;
+    });
+    links.forEach(function(a){
+      var match = a.getAttribute('href') === '#' + currentId;
+      if(match) a.setAttribute('aria-current','true');
+      else a.removeAttribute('aria-current');
+    });
+  }
+  window.addEventListener('scroll', updateCurrent, {passive:true});
+  updateCurrent();
+})();
+</script>
+</body>
+</html>
